@@ -42,9 +42,11 @@ SLEEPING BETTER
 3. Dim the lights and screens early: Lower household lighting an hour before sleep and keep phones out of the bedroom to help your brain naturally signal that it is time to rest.
 
 WHAT AI DOESN'T REPLACE
-- Why see a professional before starting: An AI cannot physically examine your knee, observe how you walk or use stairs, or identify the underlying cause of pain that has lasted two weeks. You must consult a doctor or physiotherapist before starting any physical activity programme so they can evaluate your knee and confirm which movements are appropriate for you.
+- Why see a professional before starting: An AI cannot physically examine your knee, observe how you walk or use stairs, or identify the underlying cause of pain that has lasted two weeks.
+You must consult a doctor or physiotherapist before starting any physical activity programme so they can evaluate your knee and confirm which movements are appropriate for you.
 
-- Signs that should make me see one quickly: Seek prompt medical attention if you develop a fever combined with a red, hot, or swollen knee; severe swelling; an inability to bear weight on the leg; a locked knee that cannot fully bend or straighten; or sharp, worsening pain that wakes you at night.
+- Signs that should make me see one quickly: Seek prompt medical attention if you develop a fever combined with a red, hot, or swollen knee; severe swelling; an inability to bear weight on the leg;
+a locked knee that cannot fully bend or straighten; or sharp, worsening pain that wakes you at night.
 
 - AI answers that seemed too sure of themselves: Examples of overly confident or misleading AI responses include diagnosing your pain as a specific condition like "tendinitis" or "runner's knee," guaranteeing that low-impact activities like walking or gentle stretching are safe for your knee, or promising that specific exercises will strengthen away and eliminate your pain without an in-person medical evaluation.
 
